@@ -11,6 +11,7 @@ profile:
   more_info: >
     <p>lichunyang_1@outlook.com</p>
     <p>Xi'an, China</p>
+    <p><a href="https://orcid.org/0009-0000-3684-2849" title="ORCID" target="_blank" rel="noopener"><i class="ai ai-orcid"></i> 0009-0000-3684-2849</a></p>
  
 latest_posts:
   enable: false
