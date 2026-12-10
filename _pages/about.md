@@ -12,11 +12,11 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <ul class="contact-links">
-    <li><a href="mailto:lichunyang_1@outlook.com" title="Email / 邮箱"><i class="fa-solid fa-envelope"></i><span>lichunyang_1@outlook.com</span></a></li>
-    <li><a href="https://scholar.google.com/citations?user=Ygb4CkIAAAAJ" target="_blank" rel="noopener" title="Google Scholar / 谷歌学术"><i class="ai ai-google-scholar"></i><span class="lang-content lang-inline" data-lang-content="zh">谷歌学术</span><span class="lang-content lang-inline" data-lang-content="en">Google Scholar</span></a></li>
-    <li><a href="https://github.com/lichunown" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i><span>GitHub</span></a></li>
-    <li><a href="https://orcid.org/0009-0000-3684-2849" target="_blank" rel="noopener" title="ORCID / 学术档案"><i class="ai ai-orcid"></i><span class="lang-content lang-inline" data-lang-content="zh">ORCID 学术档案</span><span class="lang-content lang-inline" data-lang-content="en">ORCID profile</span><span class="contact-sub">0009-0000-3684-2849</span></a></li>
-    <li class="contact-location"><i class="fa-solid fa-location-dot"></i><span>Xi'an, China</span></li>
+    <li><a href="mailto:lichunyang_1@outlook.com" title="Email / 邮箱"><i class="fa-solid fa-envelope"></i><span class="contact-text">lichunyang_1@outlook.com</span></a></li>
+    <li><a href="https://scholar.google.com/citations?user=Ygb4CkIAAAAJ" target="_blank" rel="noopener" title="Google Scholar / 谷歌学术"><i class="ai ai-google-scholar"></i><span class="contact-text"><span class="lang-content lang-inline" data-lang-content="zh">谷歌学术</span><span class="lang-content lang-inline" data-lang-content="en">Google Scholar</span></span></a></li>
+    <li><a href="https://github.com/lichunown" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i><span class="contact-text">GitHub</span></a></li>
+    <li><a href="https://orcid.org/0009-0000-3684-2849" target="_blank" rel="noopener" title="ORCID / 学术档案"><i class="ai ai-orcid"></i><span class="contact-text"><span class="lang-content lang-inline" data-lang-content="zh">ORCID 学术档案</span><span class="lang-content lang-inline" data-lang-content="en">ORCID profile</span><span class="contact-sub">0009-0000-3684-2849</span></span></a></li>
+    <li class="contact-location"><i class="fa-solid fa-location-dot"></i><span class="contact-text">Xi'an, China</span></li>
     </ul>
 
 latest_posts:

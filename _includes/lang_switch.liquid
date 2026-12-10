@@ -84,13 +84,20 @@
     color: var(--global-theme-color);
   }
   .contact-links a {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: flex-start;
+    min-width: 0;
     color: var(--global-text-color);
   }
   .contact-links a:hover {
     color: var(--global-theme-color);
     text-decoration: none;
   }
-  .contact-links span {
+  /* text sits in its own column, so wrapped lines stay aligned under the title */
+  .contact-links .contact-text {
+    flex: 1 1 auto;
+    min-width: 0;
     overflow-wrap: anywhere;
   }
   .contact-links .contact-sub {
