@@ -47,6 +47,61 @@
     color: var(--global-text-color-light);
     font-size: 0.85rem;
   }
+  /* inline language variants: link titles under the profile photo */
+  .lang-content.lang-inline {
+    display: inline;
+  }
+  .lang-content.lang-inline[data-lang-content='en'] {
+    display: none;
+  }
+  html[data-lang='en'] .lang-content.lang-inline[data-lang-content='zh'] {
+    display: none;
+  }
+  html[data-lang='en'] .lang-content.lang-inline[data-lang-content='en'] {
+    display: inline;
+  }
+  /* contact links under the profile photo */
+  .profile .more-info .contact-links {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 0;
+    font-family: Roboto, 'Helvetica Neue', Arial, 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .contact-links li {
+    display: flex;
+    align-items: flex-start;
+    margin: 4px 0;
+  }
+  .contact-links i {
+    flex: none;
+    width: 1.3rem;
+    margin-right: 0.3rem;
+    font-size: 1rem;
+    line-height: inherit;
+    text-align: center;
+    color: var(--global-theme-color);
+  }
+  .contact-links a {
+    color: var(--global-text-color);
+  }
+  .contact-links a:hover {
+    color: var(--global-theme-color);
+    text-decoration: none;
+  }
+  .contact-links span {
+    overflow-wrap: anywhere;
+  }
+  .contact-links .contact-sub {
+    margin-left: 0.4em;
+    color: var(--global-text-color-light);
+    font-size: 0.8rem;
+  }
+  .contact-links .contact-location,
+  .contact-links .contact-location i {
+    color: var(--global-text-color-light);
+  }
 </style>
 <script>
   (function () {
