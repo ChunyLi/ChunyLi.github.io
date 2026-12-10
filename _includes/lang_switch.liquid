@@ -1,0 +1,82 @@
+<style>
+  .lang-content[data-lang-content='en'] {
+    display: none;
+  }
+  html[data-lang='en'] .lang-content[data-lang-content='zh'] {
+    display: none;
+  }
+  html[data-lang='en'] .lang-content[data-lang-content='en'] {
+    display: block;
+  }
+  .lang-switch {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+  }
+  .lang-switch .lang-option {
+    padding: 0 3px;
+    border: 0;
+    background: none;
+    color: var(--global-text-color);
+    font-family: inherit;
+    font-size: 0.85rem;
+    line-height: 20px;
+    cursor: pointer;
+    opacity: 0.6;
+  }
+  .lang-switch .lang-option:hover {
+    opacity: 1;
+  }
+  .lang-switch .lang-active {
+    color: var(--global-theme-color);
+    font-weight: 600;
+    opacity: 1;
+  }
+  .lang-switch .lang-sep {
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+  }
+</style>
+<script>
+  (function () {
+    var KEY = 'about-lang';
+    var root = document.documentElement;
+    function normalize(value) {
+      return value === 'en' ? 'en' : 'zh';
+    }
+    function apply(lang, save) {
+      lang = normalize(lang);
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang === 'en' ? 'en' : 'zh');
+      if (save) {
+        try {
+          localStorage.setItem(KEY, lang);
+        } catch (e) {}
+      }
+      var options = document.querySelectorAll('[data-lang-option]');
+      for (var i = 0; i < options.length; i++) {
+        var active = options[i].getAttribute('data-lang-option') === lang;
+        options[i].classList.toggle('lang-active', active);
+        options[i].setAttribute('aria-pressed', active ? 'true' : 'false');
+      }
+    }
+    // runs in <head>, before the page is painted
+    try {
+      apply(localStorage.getItem(KEY), false);
+    } catch (e) {
+      apply(null, false);
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      apply(root.getAttribute('data-lang'), false);
+    });
+    document.addEventListener('click', function (event) {
+      var el = event.target;
+      while (el && el !== document && !(el.getAttribute && el.getAttribute('data-lang-option'))) {
+        el = el.parentNode;
+      }
+      if (el && el !== document) {
+        apply(el.getAttribute('data-lang-option'), true);
+      }
+    });
+  })();
+</script>

@@ -107,7 +107,16 @@
                 </li>
               {% endif %}
             {% endif %}
-          {% endfor %} 
+          {% endfor %}
+
+          {% if page.lang_switch %}
+            <!-- Language switch -->
+            <li class="toggle-container lang-switch">
+              <button type="button" class="lang-option" data-lang-option="zh" title="中文" aria-pressed="true">中</button>
+              <span class="lang-sep">/</span>
+              <button type="button" class="lang-option" data-lang-option="en" title="English" aria-pressed="false">EN</button>
+            </li>
+          {% endif %}
 
           {% if site.search_enabled %}
             <!-- Search -->

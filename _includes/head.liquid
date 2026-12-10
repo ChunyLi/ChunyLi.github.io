@@ -83,6 +83,11 @@
   </script>
 {% endif %}
 
+<!-- Language switch -->
+{% if page.lang_switch %}
+  {% include lang_switch.liquid %}
+{% endif %}
+
 <!-- GeoJSON support via Leaflet -->
 {% if page.map %}
   <link
