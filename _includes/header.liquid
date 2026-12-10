@@ -109,15 +109,6 @@
             {% endif %}
           {% endfor %}
 
-          {% if page.lang_switch %}
-            <!-- Language switch -->
-            <li class="toggle-container lang-switch">
-              <button type="button" class="lang-option" data-lang-option="zh" title="中文" aria-pressed="true">中</button>
-              <span class="lang-sep">/</span>
-              <button type="button" class="lang-option" data-lang-option="en" title="English" aria-pressed="false">EN</button>
-            </li>
-          {% endif %}
-
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
@@ -138,6 +129,14 @@
           {% endif %}
         </ul>
       </div>
+      {% if page.lang_switch %}
+        <!-- Language switch (kept outside the collapsible menu so it stays in the top-right corner) -->
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-option" data-lang-option="zh" title="中文" aria-pressed="true">中</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-option" data-lang-option="en" title="English" aria-pressed="false">EN</button>
+        </div>
+      {% endif %}
     </div>
   </nav>
   {% if site.enable_progressbar %}

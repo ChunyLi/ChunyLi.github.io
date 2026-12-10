@@ -11,7 +11,18 @@
   .lang-switch {
     display: flex;
     align-items: center;
+    order: 6;
+    margin-left: 0.75rem;
     white-space: nowrap;
+  }
+  /* on small screens the menu drops below the bar and the switch stays beside the menu button */
+  @media (max-width: 575.98px) {
+    .lang-switch {
+      order: 5;
+    }
+    #navbarNav {
+      order: 7;
+    }
   }
   .lang-switch .lang-option {
     padding: 0 3px;
