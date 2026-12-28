@@ -57,66 +57,90 @@
   contents:
     - title: 城市知识体系术语优化
       year: 2024
-      description: Prompt Learning，LLM，NLP
+      description:
+        - 面向城市数据互联互通需求，构建城市级语义本体系统，为多源异构政务数据提供统一对齐标准；服务于京民通等多个政务应用，有效降低跨域数据对接与治理成本。
+        - Prompt Learning，LLM，NLP
     - title: 京民通数字化控件推荐
       year: 2023
-      description: 推荐算法，图学习
+      description:
+        - 研发政务智能表单系统，实现字段智能推荐与数据要素自动映射，业务人员可自助快速建表；表单创建平均耗时缩短 55%，支撑政务应用快速搭建上线。
+        - 推荐算法，图学习
     - title: 城市操作系统数据同步插件
       year: 2023
-      description: elasticsearch，java
+      description:
+        - 自研轻量级准实时数据同步工具（Java 原生），资源占用显著低于 Flink 等大数据组件；支持多类异构数据库并发同步，日均同步数据百万级，打通数据采集到应用链路。
+        - elasticsearch，java
     - title: 重点人群特征分析
       year: 2022
-      description: 数据挖掘，特征选择
+      description:
+        - 基于京东大规模用户购物与行为数据，构建画像分析算法，从上万维特征中提炼强相关特征集合，实现重点人群精准发现与筛选，有效辅助业务专家快速研判。
+        - 数据挖掘，特征选择
     - title: 城市实体轨迹建模
       year: 2021
-      description: 轨迹分析，数据挖掘
+      description:
+        - 面向城市治理应用需求，基于用户轨迹数据构建轨迹画像分析算法，实现重点用户关键身份有效识别，相关算法已在政务场景实际落地，为城市治理研判提供支撑。
+        - 轨迹分析，数据挖掘
     - title: 南京园博园-智慧园博接驳车管理
       year: 2020
       description: 轨迹分析，轨迹预测
     - title: 锅炉燃烧效率优化
       year: 2019
-      description: 强化学习，控制系统
+      description:
+        - 面向火电厂节能降耗需求，构建强化学习锅炉控制模型并应用于热电厂实际运行，在保障机组安全、能耗稳定的条件下实现能源高效利用与优化管理。
+        - 强化学习，控制系统
 
 - title: Research Projects
   type: time_table
   contents:
+    - title: 信息不充分条件下城市生命线工程运营管理与韧性恢复研究 (62502028) 【参与】
+      year: 2024 - 2026
+      description: 国家自然科学基金年度专项项目
     - title: 面向低质量时空数据的深度学习方法研究 (62172034) 【参与】
       year: 2022 - 2025
       description: 国家自然科学基金面上项目
-    - title: 面向低质量时空数据的深度学习方法研究 (62172034) 【参与】
+    - title: 基于联邦学习的多方跨域城市画像构建技术研究 (4212021) 【参与】
       year: 2021 - 2023
       description: 北京市自然基金项目
-    - title: 基于城市多源数据的人群智能分析技术与应用 (Z201100006820053)【参与】
+    - title: 基于城市多源数据的人群智能分析技术与应用 (Z201100006820053) 【参与】
       year: 2020 - 2023
       description: 北京市科学技术委员会项目
-    - title: 国家中心城市数据管控与知识萃取技术和系统应用 (2019YFB2101800)【参与】
+    - title: 国家中心城市数据管控与知识萃取技术和系统应用 (2019YFB2101800) 【参与】
       year: 2019 - 2022
       description: 国家重点研发计划项目
 
-# - title: Honors and Awards
-#   type: time_table
-#   contents:
-#     - year: 1921
-#       items:
-#         - Nobel Prize in Physics
-#         - Matteucci Medal
-#     - year: 2029
-#       items:
-#         - Max Planck Medal
+- title: Patents
+  type: time_table
+  contents:
+    - title: 业务术语扩充方法、装置、电子设备及存储介质
+      year: 2025
+      description:
+        - 中国发明专利 CN122549422A（第一发明人）
+        - 发明人：<strong>李春洋</strong>、易修文、黄智超、张钧波、齐德康、郑宇
+    - title: 样本池构建方法和装置、以及算法训练方法和装置
+      year: 2019
+      description:
+        - 中国发明专利 CN110717600B（第三发明人）
+        - 发明人：郑宇、张玥、<strong>李春洋</strong>、霍雨森、朱翔宇、徐浩然、邓欣、王小波、詹仙园、张钧波
+    - title: 强化学习方法、装置、计算机可读介质及电子设备
+      year: 2019
+      description:
+        - 中国发明专利 CN110533192B（第四发明人）
+        - 发明人：郑宇、詹仙园、徐浩然、<strong>李春洋</strong>、张玥、霍雨森、朱翔宇、王小波、邓欣、张钧波
+
+- title: Honors and Awards
+  type: time_table
+  contents:
+    - year: 2018
+      items:
+        - 美国大学生数学建模竞赛 M奖（一等奖）
+    - year: 2017
+      items:
+        - 全国大学生数学建模竞赛国家级二等奖
 
 - title: Academic Interests
-  type: nested_list
+  type: list
   contents:
-    - title: Machine Learning
-      items:
-        - Graph Learning
-        - LLM
-        - Knowledge Graph
-    - title: Data Management
-      items:
-        - Ontology Learning
-        - Recommended System
-        - Dataset Construction
+    - Semantic Matching, Data Governance, Knowledge Graphs, Large Language Models, Urban Knowledge Systems, Urban Computing
 
 # - title: Other Interests
 #   type: list

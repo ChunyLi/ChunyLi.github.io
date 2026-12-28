@@ -9,6 +9,7 @@ layout: default
         {{ site.last_name }}
       {% else %}
         {{ site.title }}
+        {%- if page.profile.chinese_name %} ({{ page.profile.chinese_name }}){% endif -%}
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
